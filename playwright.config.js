@@ -12,7 +12,7 @@ export default defineConfig({
   },
   reporter: [
     ["list"],
-    ["html", { open: "never", outputFolder: "playwright-report" }],
+    ["html", { open: "never", outputFolder: "execution-reports/playwright-report" }],
     ["json", { outputFile: "execution-reports/results.json" }],
   ],
   use: {

@@ -23,7 +23,7 @@
         "html",
         {
           "open": "never",
-          "outputFolder": "playwright-report"
+          "outputFolder": "execution-reports/playwright-report"
         }
       ],
       [
@@ -130,12 +130,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 811,
+                      "duration": 895,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:25.520Z",
+                      "startTime": "2026-08-06T09:55:44.019Z",
                       "attachments": []
                     }
                   ],
@@ -165,12 +165,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 1504,
+                      "duration": 3542,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:26.332Z",
+                      "startTime": "2026-08-06T09:55:44.917Z",
                       "attachments": []
                     }
                   ],
@@ -200,12 +200,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 1966,
+                      "duration": 14359,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:27.838Z",
+                      "startTime": "2026-08-06T09:55:48.460Z",
                       "attachments": []
                     }
                   ],
@@ -235,12 +235,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 2827,
+                      "duration": 13469,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:29.805Z",
+                      "startTime": "2026-08-06T09:56:02.823Z",
                       "attachments": []
                     }
                   ],
@@ -270,12 +270,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 3820,
+                      "duration": 3995,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:32.633Z",
+                      "startTime": "2026-08-06T09:56:16.295Z",
                       "attachments": []
                     }
                   ],
@@ -305,12 +305,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 3692,
+                      "duration": 4011,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:36.455Z",
+                      "startTime": "2026-08-06T09:56:20.292Z",
                       "attachments": []
                     }
                   ],
@@ -339,12 +339,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 1410,
+                      "duration": 1368,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:40.149Z",
+                      "startTime": "2026-08-06T09:56:24.305Z",
                       "attachments": []
                     }
                   ],
@@ -373,12 +373,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 3638,
+                      "duration": 5047,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:41.560Z",
+                      "startTime": "2026-08-06T09:56:25.674Z",
                       "attachments": []
                     }
                   ],
@@ -425,12 +425,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 14217,
+                      "duration": 15465,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:12:45.209Z",
+                      "startTime": "2026-08-06T09:56:30.752Z",
                       "attachments": []
                     }
                   ],
@@ -460,12 +460,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 4223,
+                      "duration": 3582,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:13:00.834Z",
+                      "startTime": "2026-08-06T09:56:47.675Z",
                       "attachments": []
                     }
                   ],
@@ -494,12 +494,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 8239,
+                      "duration": 6784,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:13:05.059Z",
+                      "startTime": "2026-08-06T09:56:51.258Z",
                       "attachments": []
                     }
                   ],
@@ -528,12 +528,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 3745,
+                      "duration": 3559,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:13:13.300Z",
+                      "startTime": "2026-08-06T09:56:58.043Z",
                       "attachments": []
                     }
                   ],
@@ -563,12 +563,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 18938,
+                      "duration": 48548,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:13:17.048Z",
+                      "startTime": "2026-08-06T09:57:01.603Z",
                       "attachments": []
                     }
                   ],
@@ -598,12 +598,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 26802,
+                      "duration": 44423,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:13:35.990Z",
+                      "startTime": "2026-08-06T09:57:50.155Z",
                       "attachments": []
                     }
                   ],
@@ -632,12 +632,12 @@
                     {
                       "workerIndex": 0,
                       "status": "passed",
-                      "duration": 5168,
+                      "duration": 23345,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-08-06T05:14:02.793Z",
+                      "startTime": "2026-08-06T09:58:34.579Z",
                       "attachments": []
                     }
                   ],
@@ -656,8 +656,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-08-06T05:12:20.529Z",
-    "duration": 107837.613,
+    "startTime": "2026-08-06T09:55:38.430Z",
+    "duration": 199947.926,
     "expected": 15,
     "skipped": 0,
     "unexpected": 0,

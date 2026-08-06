@@ -9,7 +9,7 @@
     "test:regression": "npx playwright test --project=regression",
     "test:api": "npx playwright test --project=api",
     "test:ui": "npx playwright test --project=ui",
-    "test:report": "npx playwright show-report playwright-report",
+    "test:report": "npx playwright show-report execution-reports/playwright-report",
     "post:xray:xml": "node commonUtils/xrayConvert.js",
     "post:test:xray": "npm run post:xray:xml && node commonUtils/xrayConfig.js"
   },

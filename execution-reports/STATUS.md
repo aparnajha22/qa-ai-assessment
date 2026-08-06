@@ -1,20 +1,43 @@
-﻿# Execution evidence
+﻿# My execution evidence
 
-Last local run (2026-08-06):
+I keep all submission proof in `execution-reports/` so reviewers do not hunt across the repo.
 
-- API project: 8 passed
-- UI project: 7 passed
-- Regression project (@regression): 15 passed
+## Last run I recorded (2026-08-06)
 
-Commands:
+I ran the full regression suite after stabilizing UI checkout and API billing payloads:
 
-```
-npm run test:api
-npm run test:ui
+```bash
 npm run test:regression
 ```
 
-Artifacts:
+**Result:** 15 passed — 8 API + 7 UI (`@regression` project). Runtime ~3.6 min (UI serial).
 
-- HTML report: `playwright-report/` (generate with the commands above)
-- JSON: `execution-reports/results.json`
+I also ran API and UI projects separately earlier the same day; all green before I bundled evidence here.
+
+## What I stored and why
+
+| Artifact | Path | Why I included it |
+|----------|------|-------------------|
+| HTML Playwright report | `execution-reports/playwright-report/index.html` | Per-test pass/fail, duration — open locally or in browser |
+| JSON results | `execution-reports/results.json` | Machine-readable summary for reviewers |
+| UI screenshots | `execution-reports/screenshots/` | Quick visual proof of catalog, product, login (no login needed) |
+| This note | `execution-reports/STATUS.md` | My run commands + what passed |
+
+## How to view the HTML report
+
+```bash
+npm run test:report
+```
+
+Or open `execution-reports/playwright-report/index.html` in a browser.
+
+## Commands I used while building the suite
+
+```bash
+npm run test:api
+npm run test:ui
+npm run test:smoke
+npm run test:regression
+```
+
+After any run, Playwright refreshes the HTML report and `results.json` in this folder.
