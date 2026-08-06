@@ -1,0 +1,14 @@
+---
+description: Toolshop Prism Playwright conventions
+globs: ["**/*.{js,ts,md}"]
+alwaysApply: false
+---
+
+# Toolshop automation conventions
+
+- Prefer `data-test` locators on https://practicesoftwaretesting.com/
+- Keep page objects under `UI/pageobjects` and API helpers under `API/pageobjects`
+- Tag tests `@smoke` and/or `@regression`
+- Do not hardcode bearer tokens or real credentials
+- Register requires house number; COD payment requires Confirm twice
+- Prefer in-stock products when adding to cart

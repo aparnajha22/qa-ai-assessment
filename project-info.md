@@ -4,7 +4,7 @@
 **Application Under Test:** Practice Software Testing Toolshop – Checkout & Application Flow  
 **UI:** https://practicesoftwaretesting.com/  
 **API:** https://api.practicesoftwaretesting.com  
-**Assessment Start Date:** 2026-08-06 / **Submission Date:** TBD
+**Assessment Start Date:** 2026-08-06 / **Submission Date:** 2026-08-06
 
 ## Project Summary
 
