@@ -17,6 +17,24 @@ class toolshopCatalogPage {
     await this.productNames.first().click();
   }
 
+  async openInStockProduct() {
+    const count = await this.productNames.count();
+    for (let i = 0; i < count; i++) {
+      await this.productNames.nth(i).click();
+      const outOfStock = this.page.locator('[data-test="out-of-stock"]');
+      const addBtn = this.addToCart;
+      if (
+        !(await outOfStock.isVisible().catch(() => false)) &&
+        (await addBtn.isEnabled().catch(() => false))
+      ) {
+        return;
+      }
+      await this.goHome();
+      await this.expectProductsVisible();
+    }
+    throw new Error("No in-stock product found on catalog");
+  }
+
   async search(keyword) {
     await this.searchQuery.fill(keyword);
     await this.searchSubmit.click();

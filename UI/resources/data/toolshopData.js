@@ -3,13 +3,14 @@ const { faker } = require("@faker-js/faker");
 function buildUniqueUser() {
   const stamp = Date.now();
   return {
-    firstName: faker.person.firstName(),
-    lastName: faker.person.lastName(),
+    firstName: faker.person.firstName().slice(0, 12),
+    lastName: faker.person.lastName().slice(0, 12),
     email: `qa.toolshop.${stamp}@mail.com`,
     password: `Toolshop#Qa${stamp}`,
     dob: "1990-05-15",
     phone: "5551234567",
     street: "Test Street 1",
+    houseNumber: "12",
     city: "New York",
     state: "NY",
     country: "US",

@@ -13,6 +13,7 @@ class toolshopAuthPage {
     this.dob = page.locator('[data-test="dob"]');
     this.street = page.locator('[data-test="street"]');
     this.postalCode = page.locator('[data-test="postal_code"]');
+    this.houseNumber = page.locator('[data-test="house_number"]');
     this.city = page.locator('[data-test="city"]');
     this.state = page.locator('[data-test="state"]');
     this.country = page.locator('[data-test="country"]');
@@ -39,8 +40,9 @@ class toolshopAuthPage {
     await this.firstName.fill(user.firstName);
     await this.lastName.fill(user.lastName);
     await this.dob.fill(user.dob);
-    await this.street.fill(user.street);
     await this.postalCode.fill(user.postalCode);
+    await this.houseNumber.fill(user.houseNumber || "12");
+    await this.street.fill(user.street);
     await this.city.fill(user.city);
     await this.state.fill(user.state);
     await this.country.selectOption(user.country);
@@ -48,6 +50,7 @@ class toolshopAuthPage {
     await this.email.fill(user.email);
     await this.password.fill(user.password);
     await this.registerSubmit.click();
+    await this.page.waitForURL(/auth\/login/, { timeout: 15000 });
   }
 
   async login(email, password) {
@@ -55,11 +58,17 @@ class toolshopAuthPage {
     await this.email.fill(email);
     await this.password.fill(password);
     await this.loginSubmit.click();
+    await this.navMenu.waitFor({ state: "visible", timeout: 20000 });
   }
 
   async openMyAccount() {
     await this.navMenu.click();
     await this.navMyAccount.click();
+  }
+
+  async openProfile() {
+    await this.navMenu.click();
+    await this.page.locator('[data-test="nav-my-profile"]').click();
   }
 }
 

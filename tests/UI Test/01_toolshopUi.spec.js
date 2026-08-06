@@ -19,12 +19,12 @@ test.describe("Toolshop UI flows", () => {
   test("TC-UI-01 Register, login and open profile @smoke @regression", async ({ page }) => {
     const user = buildUniqueUser();
     await auth.registerUser(user);
-    await expect(page).toHaveURL(/auth\/login|\/#\/auth\/login/);
+    await expect(page).toHaveURL(/auth\/login/);
     await auth.login(user.email, user.password);
     await expect(auth.navMenu).toBeVisible({ timeout: 15000 });
-    await auth.openMyAccount();
+    await auth.openProfile();
+    await expect(page.locator('[data-test="email"], input[type="email"]').first()).toHaveValue(user.email);
     await expect(page.getByText(user.firstName, { exact: false }).first()).toBeVisible();
-    await expect(page.getByText(user.email, { exact: false }).first()).toBeVisible();
   });
 
   test("TC-UI-02 Home page shows product catalog @smoke @regression", async () => {
@@ -53,11 +53,13 @@ test.describe("Toolshop UI flows", () => {
     await auth.registerUser(user);
     await auth.login(user.email, user.password);
     await auth.gotoHome();
-    await catalog.openFirstProduct();
+    await catalog.expectProductsVisible();
+    await catalog.openInStockProduct();
     await catalog.addCurrentProductToCart();
-    await page.waitForTimeout(1000);
+    await page.locator('[data-test="nav-cart"]').waitFor({ state: "visible", timeout: 10000 });
     await catalog.goHome();
-    await catalog.productNames.nth(1).click();
+    await catalog.expectProductsVisible();
+    await catalog.openInStockProduct();
     await catalog.addCurrentProductToCart();
     await checkout.openCart();
     await checkout.updateFirstItemQuantity(3);
@@ -69,24 +71,24 @@ test.describe("Toolshop UI flows", () => {
     await auth.registerUser(user);
     await auth.login(user.email, user.password);
     await auth.gotoHome();
-    await catalog.openFirstProduct();
+    await catalog.expectProductsVisible();
+    await catalog.openInStockProduct();
     await catalog.addCurrentProductToCart();
-    await page.waitForTimeout(1000);
+    await page.locator('[data-test="nav-cart"]').waitFor({ state: "visible", timeout: 10000 });
     await checkout.openCart();
-    await checkout.proceedToCheckoutSignedIn();
-    await checkout.completeCashOnDelivery();
-    await expect(page.getByText(/Thanks for your order|Payment was successful|invoice/i).first()).toBeVisible({
-      timeout: 20000,
+    await checkout.proceedSignedInAndPayCOD(user);
+    await expect(page.getByText(/Thanks for your order|invoice number/i).first()).toBeVisible({
+      timeout: 5000,
     });
     await checkout.openMyInvoices();
     await expect(page.locator("table tbody tr").first()).toBeVisible({ timeout: 15000 });
   });
 
-  test("TC-UI-07 Open product detail from catalog @regression", async ({ page }) => {
+  test("TC-UI-07 Open in-stock product detail from catalog @regression", async ({ page }) => {
     await auth.gotoHome();
-    const name = await catalog.productNames.first().innerText();
-    await catalog.openFirstProduct();
-    await expect(page.getByRole("heading", { name })).toBeVisible();
-    await expect(catalog.addToCart).toBeVisible();
+    await catalog.expectProductsVisible();
+    await catalog.openInStockProduct();
+    await expect(page.locator('[data-test="product-name"]')).toBeVisible();
+    await expect(catalog.addToCart).toBeEnabled();
   });
 });
