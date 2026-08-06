@@ -64,6 +64,8 @@ Same phase loop: context → risks/ACs → manual CSV → smoke automation → r
 
 ## Coverage map
 
+See also: `traceability-matrix.md`, `API-TestScenarios.md`, `tool-workflow.md`, `exploratory-testing-notes.md`, `automation-opportunities.md`, `defect-report.md`.
+
 | Area | Manual | UI Auto | API Auto | Tags |
 |------|--------|---------|----------|------|
 | Register / Login / Profile | Yes | Yes | Yes | Smoke / Regression |

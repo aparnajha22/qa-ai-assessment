@@ -26,15 +26,23 @@ copy .env.example .env
 | Path | Purpose |
 |------|---------|
 | `FunctionalTestCase.csv` | Manual functional cases (Smoke / Regression) |
+| `API-TestScenarios.md` | API scenario list (maps to `TC-API-*` specs) |
 | `project-info.md` | Project context, AI workflow, risks, coverage map |
+| `tool-workflow.md` | AI tool workflow (phases, context, validation loop) |
+| `exploratory-testing-notes.md` | Exploratory session findings |
+| `automation-opportunities.md` | Next automation candidates |
+| `defect-report.md` | RCA for SUT quirks found during testing |
+| `traceability-matrix.md` | AC → manual → UI → API mapping |
 | `ai-prompts/` | Prompt history by phase |
 | `UI/pageobjects/` | Toolshop UI page objects (Prism) |
 | `API/pageobjects/toolshopApi.js` | Toolshop API helper |
 | `UI/resources/data/toolshopData.js` | Dynamic user + invoice payloads |
 | `tests/UI Test/` | UI specs |
 | `tests/API Test/` | API specs |
-| `playwright-report/` | HTML report after a run |
+| `execution-reports/playwright-report/` | HTML report after a run (submission evidence) |
 | `execution-reports/results.json` | JSON results after a run |
+| `execution-reports/screenshots/` | UI evidence captures I saved for reviewers |
+| `execution-reports/STATUS.md` | My run log — commands, pass count, where artifacts live |
 | `.cursor/` | Cursor MCP / settings (Playwright MCP optional) |
 | `.agents/skills/` | Cursor agent skills |
 
@@ -76,8 +84,9 @@ npm run test:regression
 
 After any run:
 
-- HTML: `playwright-report/index.html` → `npx playwright show-report`
+- HTML: `execution-reports/playwright-report/index.html` → `npm run test:report`
 - JSON: `execution-reports/results.json`
+- Screenshots + run log: `execution-reports/screenshots/`, `execution-reports/STATUS.md`
 - Failures keep screenshot / video / trace under `test-results/`
 
 ## Cursor tooling
