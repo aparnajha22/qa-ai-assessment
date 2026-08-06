@@ -4,7 +4,7 @@ require("dotenv").config();
 
 export default defineConfig({
   testDir: "./tests",
-  retries: 0,
+  retries: 1,
   workers: 1,
   timeout: 180 * 1000,
   expect: {

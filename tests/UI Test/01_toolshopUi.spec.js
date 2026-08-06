@@ -36,7 +36,7 @@ test.describe("Toolshop UI flows", () => {
   test("TC-UI-03 Login fails with incorrect password @regression", async ({ page }) => {
     const user = buildUniqueUser();
     await auth.registerUser(user);
-    await auth.login(user.email, "WrongPass#999");
+    await auth.loginExpectFailure(user.email, "WrongPass#999");
     await expect(auth.loginError).toBeVisible({ timeout: 10000 });
   });
 

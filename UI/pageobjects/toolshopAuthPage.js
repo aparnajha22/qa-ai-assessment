@@ -61,6 +61,13 @@ class toolshopAuthPage {
     await this.navMenu.waitFor({ state: "visible", timeout: 20000 });
   }
 
+  async loginExpectFailure(email, password) {
+    await this.openSignIn();
+    await this.email.fill(email);
+    await this.password.fill(password);
+    await this.loginSubmit.click();
+  }
+
   async openMyAccount() {
     await this.navMenu.click();
     await this.navMyAccount.click();

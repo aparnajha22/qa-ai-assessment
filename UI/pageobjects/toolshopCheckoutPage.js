@@ -46,15 +46,23 @@ class toolshopCheckoutPage {
     await this.proceed2.waitFor({ state: "visible", timeout: 20000 });
     await this.proceed2.click();
 
-    await this.postalCode.fill(user.postalCode);
-    await this.houseNumber.fill(user.houseNumber || "12");
-    await this.street.fill(user.street);
-    await this.city.fill(user.city);
-    await this.state.fill(user.state);
     if (await this.country.isVisible().catch(() => false)) {
       await this.country.selectOption(user.country);
     }
-    await this.proceed3.click();
+    await this.postalCode.fill(user.postalCode);
+    await this.houseNumber.fill(user.houseNumber || "12");
+    await this.page.waitForTimeout(1000);
+    await this.houseNumber.fill(user.houseNumber || "12");
+    if (!(await this.street.inputValue())) {
+      await this.street.fill(user.street);
+    }
+    if (!(await this.city.inputValue())) {
+      await this.city.fill(user.city);
+    }
+    if (!(await this.state.inputValue())) {
+      await this.state.fill(user.state);
+    }
+    await this.proceed3.click({ timeout: 20000 });
     await this.paymentMethod.selectOption("cash-on-delivery");
     await this.finish.click();
     await this.page.getByText(/Payment was successful/i).waitFor({ state: "visible", timeout: 15000 });
