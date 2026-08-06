@@ -1,52 +1,52 @@
-# AI Prompts – Test Data
+# My AI prompts – test data
 
-Prompts used for UI/API test data and invoice payloads.
+Prompts I used for UI/API test data and invoice payloads.
 
 ---
 
 ### Entry 1 – Unique registration data
 
-**Prompt:**
+**My prompt:**
 ```
 Generate a safe registration payload pattern for Toolshop API/UI.
 Password must pass complexity and must not be a known breached password.
 Need unique email each run. Include address fields and DOB rules (18–75).
 ```
 
-**AI Response Summary:**
-Suggested faker email + timestamp, password like `Toolshop#Qa{timestamp}`, DOB fixed adult date, US address for profile; phone digits only.
+**AI response (my summary):**
+Faker email + timestamp, password like `Toolshop#Qa{timestamp}`, fixed adult DOB, US address for profile; phone digits only.
 
-**Validation Notes:**
-Confirmed `Welcome01!` rejected as leaked. Timestamp password works. Kept pattern in `UI/resources/data` and API helpers.
+**How I validated:**
+I confirmed `Welcome01!` is rejected as leaked. My timestamp password works. I kept the pattern in `UI/resources/data` and API helpers.
 
 ---
 
 ### Entry 2 – Invoice billing payload
 
-**Prompt:**
+**My prompt:**
 ```
 Toolshop POST /invoices rejects some country/city/postal combos.
 Assessment-style body used billing_country TG and postal 1234AA with city Hesselbury.
-Confirm a working COD invoice payload and a failing one for negative tests.
+Confirm a working COD invoice payload and a failing one for my negative tests.
 ```
 
-**AI Response Summary:**
-Working: street Zoey Shore, city Hesselbury, state Florida, country TG, postal 1234AA, payment_method cash-on-delivery, payment_details {}. Failing: US + New York + 10001 often fails city/country validation on this API.
+**AI response (my summary):**
+Working: street Zoey Shore, city Hesselbury, state Florida, country TG, postal 1234AA, payment_method cash-on-delivery, payment_details {}. Failing: US + New York + 10001 often fails city/country validation.
 
-**Validation Notes:**
-Live call succeeded with TG payload; US/NL attempts failed as expected. Locked TG payload for positive invoice tests.
+**How I validated:**
+I called the API live. TG payload succeeded; US/NL failed as expected. I locked TG for positive invoice tests.
 
 ---
 
 ### Entry 3 – Product selection strategy
 
-**Prompt:**
+**My prompt:**
 ```
-For cart tests, should I hardcode a product id or fetch first in-stock product from GET /products?
+For my cart tests, should I hardcode a product id or fetch first in-stock product from GET /products?
 ```
 
-**AI Response Summary:**
-Fetch first in-stock product each run; avoids brittle IDs after catalog refresh.
+**AI response (my summary):**
+Fetch first in-stock product each run — avoids brittle IDs after catalog refresh.
 
-**Validation Notes:**
-Adopted dynamic product id from GET /products for API and UI (select first visible card / searched item).
+**How I validated:**
+I adopted dynamic product id from GET /products for API and UI (first visible in-stock card / searched item).
