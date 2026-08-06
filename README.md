@@ -41,7 +41,7 @@ copy .env.example .env
 | `tests/API Test/` | API specs |
 | `execution-reports/playwright-report/` | HTML report after a run (submission evidence) |
 | `execution-reports/results.json` | JSON results after a run |
-| `execution-reports/screenshots/` | UI evidence captures I saved for reviewers |
+| `execution-reports/screenshots/` | My UI evidence — catalog through checkout and invoices |
 | `execution-reports/STATUS.md` | My run log — commands, pass count, where artifacts live |
 | `.cursor/` | Cursor MCP / settings (Playwright MCP optional) |
 | `.agents/skills/` | Cursor agent skills |

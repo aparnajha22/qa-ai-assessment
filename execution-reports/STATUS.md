@@ -20,7 +20,7 @@ I also ran API and UI projects separately earlier the same day; all green before
 |----------|------|-------------------|
 | HTML Playwright report | `execution-reports/playwright-report/index.html` | Per-test pass/fail, duration — open locally or in browser |
 | JSON results | `execution-reports/results.json` | Machine-readable summary for reviewers |
-| UI screenshots | `execution-reports/screenshots/` | Quick visual proof of catalog, product, login (no login needed) |
+| UI screenshots | `execution-reports/screenshots/` | Catalog, product, login, checkout thanks, My Invoices |
 | This note | `execution-reports/STATUS.md` | My run commands + what passed |
 
 ## How to view the HTML report
@@ -41,3 +41,13 @@ npm run test:regression
 ```
 
 After any run, Playwright refreshes the HTML report and `results.json` in this folder.
+
+## Checkout evidence screenshots
+
+I captured logged-in checkout proof with:
+
+```bash
+node scripts/capture-evidence-screenshots.js
+```
+
+Files `04-checkout-invoice-thanks.png` and `05-my-invoices.png` show COD double-confirm completion and invoice list.
