@@ -1,0 +1,13 @@
+﻿node_modules/
+test-results/
+playwright-report/
+allure-results/
+.env
+storeBrowserState.json
+*.log
+.DS_Store
+QA Practical Assessment.md
+tests/API Test/QA Practical Assessment.md
+extractedImg/
+API/testdata/commonAPIResponse/
+API/testdata/api_requests.log
