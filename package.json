@@ -4,10 +4,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "_comment": "add below commands in your pipeline to execute test cases and append result in xray for each test case",
-    "test:regression": "npx playwright test --project=testcases_regression --grep @regression --workers=2",
-    "post:xray:xml": "node utils/xrayConvert.js",
-    "post:test:xray": "npm run post:xray:xml && node utils/xrayConfig.js"
+    "test": "npx playwright test --project=regression",
+    "test:smoke": "npx playwright test --project=smoke",
+    "test:regression": "npx playwright test --project=regression",
+    "test:api": "npx playwright test --project=api",
+    "test:ui": "npx playwright test --project=ui",
+    "test:report": "npx playwright show-report playwright-report",
+    "post:xray:xml": "node commonUtils/xrayConvert.js",
+    "post:test:xray": "npm run post:xray:xml && node commonUtils/xrayConfig.js"
   },
   "keywords": [],
   "author": "",

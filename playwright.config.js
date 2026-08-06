@@ -1,67 +1,46 @@
 // @ts-check
 import { defineConfig } from "@playwright/test";
-require('dotenv').config();
+require("dotenv").config();
 
 export default defineConfig({
   testDir: "./tests",
-  retries: 0,
-  workers: 2,
-  //fullyParallel: true,
-  /* Maximum time one test can run for. */
-  timeout: 250 * 1000,
+  retries: 1,
+  workers: 1,
+  timeout: 180 * 1000,
   expect: {
-    timeout: 60000,
+    timeout: 30000,
   },
-  reporter: 'html',
-  // reporter: [
-  //   ["allure-playwright", {
-  //     detail: false,
-  //     suiteTitle: false,
-  //   }],
-  //   ['html', { outputFolder: "./test-results" }],],
+  reporter: [
+    ["list"],
+    ["html", { open: "never", outputFolder: "playwright-report" }],
+    ["json", { outputFile: "execution-reports/results.json" }],
+  ],
+  use: {
+    baseURL: process.env.BASE_URL,
+    browserName: "chromium",
+    headless: true,
+    screenshot: "only-on-failure",
+    video: "retain-on-failure",
+    ignoreHttpsErrors: true,
+    trace: "retain-on-failure",
+    viewport: { width: 1440, height: 900 },
+  },
   projects: [
-    // {
-    //   name: "API",
-    //   testMatch: "**/hooks.js",
-    //   use: {
-    //     browserName: "chromium",
-    //     headless: false,
-    //     screenshot: "on",
-    //     // video: {
-    //     //   mode: "on",
-    //     //   size: { width: 1200, height: 880 },
-    //     // },
-    //     //video: 'retain-on-failure',
-    //     ignoreHttpsErrors: true,
-    //     permissions: ["geolocation"],
-    //     viewport: { width: 1300, height: 900 },
-    //     trace: "on",
-    //     launchOptions: {
-    //       slowMo: 600,
-    //     },
-    //   },
-
-    // },
     {
-      name: "testcases_regression",
-      testMatch: "**/*.spec.js",
-      use: {
-        browserName: "chromium",
-        headless: false,
-        screenshot: "on",
-        video: {
-          mode: "on",
-          size: { width: 1200, height: 780 },
-        },
-        //video: 'retain-on-failure',
-        ignoreHttpsErrors: true,
-        permissions: ["geolocation"],
-        viewport: { width: 1600, height: 1200 },
-        trace: "on", //off,on
-        launchOptions: {
-          slowMo: 800,
-        },
-      },
+      name: "smoke",
+      grep: /@smoke/,
+    },
+    {
+      name: "regression",
+      grep: /@regression/,
+    },
+    {
+      name: "api",
+      testMatch: "**/API Test/**/*.spec.js",
+    },
+    {
+      name: "ui",
+      testMatch: "**/UI Test/**/*.spec.js",
     },
   ],
 });
