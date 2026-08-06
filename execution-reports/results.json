@@ -1,0 +1,666 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Aparna Jha\\Downloads\\Project\\prism_playwright\\playwright.config.js",
+    "rootDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "execution-reports/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 15000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "id": "smoke",
+        "name": "smoke",
+        "testDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "id": "regression",
+        "name": "regression",
+        "testDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "id": "api",
+        "name": "api",
+        "testDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/API Test/**/*.spec.js"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "id": "ui",
+        "name": "ui",
+        "testDir": "C:/Users/Aparna Jha/Downloads/Project/prism_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/UI Test/**/*.spec.js"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "version": "1.40.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "API Test\\01_toolshopApi.spec.js",
+      "file": "API Test/01_toolshopApi.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Toolshop API lifecycle",
+          "file": "API Test/01_toolshopApi.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-API-01 Register new user successfully @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 811,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:25.520Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-422380c9f796339601d0",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "TC-API-02 Login returns bearer token @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 1504,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:26.332Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-4cea0f1285ad60b7d4f4",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "TC-API-03 Create cart with valid token @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 1966,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:27.838Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-148afcc5cf9a81ab3930",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "TC-API-04 List products and add item to cart @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 2827,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:29.805Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-daeff98653b0d6c64486",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "TC-API-05 Verify cart contents after add @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 3820,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:32.633Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-5184ed9fe5573a01b0e5",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "TC-API-06 Generate COD invoice for cart @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 3692,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:36.455Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-83eced1375df9ac0a4b8",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "TC-API-07 Login fails with invalid password @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 1410,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:40.149Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-4404607b5420651ba137",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 90,
+              "column": 3
+            },
+            {
+              "title": "TC-API-08 Invoice fails for invalid billing country combo @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 3638,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:41.560Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "566b154db64f06575b75-09ac1f9480d7eb49507a",
+              "file": "API Test/01_toolshopApi.spec.js",
+              "line": 96,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Test\\01_toolshopUi.spec.js",
+      "file": "UI Test/01_toolshopUi.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Toolshop UI flows",
+          "file": "UI Test/01_toolshopUi.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-UI-01 Register, login and open profile @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 14217,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:12:45.209Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-de99fc8fd4c167396db1",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-02 Home page shows product catalog @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 4223,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:13:00.834Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-85fd292fafe222cd76da",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-03 Login fails with incorrect password @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 8239,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:13:05.059Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-618542453953c64b1d5d",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-04 Search products by keyword @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 3745,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:13:13.300Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-3cf12db35208e30787f5",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-05 Add product to cart and update quantity @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 18938,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:13:17.048Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-4017136c80a98373d463",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 51,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-06 COD checkout with double confirm shows invoice @smoke @regression",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 26802,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:13:35.990Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-30165711523ff3164b87",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 69,
+              "column": 3
+            },
+            {
+              "title": "TC-UI-07 Open in-stock product detail from catalog @regression",
+              "ok": true,
+              "tags": [
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "regression",
+                  "projectName": "regression",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "status": "passed",
+                      "duration": 5168,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-08-06T05:14:02.793Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bfc2fb9a6c7ec5b80f33-c7e2189a4194d956678f",
+              "file": "UI Test/01_toolshopUi.spec.js",
+              "line": 87,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-08-06T05:12:20.529Z",
+    "duration": 107837.613,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
