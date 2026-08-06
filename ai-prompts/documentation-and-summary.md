@@ -41,3 +41,22 @@ Configured list + html + json reporters in playwright.config.js. Documented path
 
 **Reason for Edits:**
 Predictable evidence location without manual copy each run.
+
+---
+
+### Entry 3 – Bundle HTML report under execution-reports
+
+**Prompt:**
+```
+I want reviewers to find all submission evidence in one folder.
+Should I keep playwright-report at repo root or move HTML output under execution-reports?
+```
+
+**AI Response Summary:**
+Point `playwright.config.js` html reporter to `execution-reports/playwright-report`; keep JSON in same parent; document in README and STATUS.
+
+**Edits You Made:**
+Changed html `outputFolder` to `execution-reports/playwright-report`. Updated `.gitignore` to `/playwright-report/` only at root. Committed `index.html` with green regression run. Added checkout/invoice screenshots beside JSON.
+
+**Reason for Edits:**
+One folder for portal reviewers — HTML, JSON, screenshots, my run log — without hunting the repo.

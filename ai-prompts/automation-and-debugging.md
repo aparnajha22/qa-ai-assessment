@@ -82,3 +82,37 @@ Use validated TG payload for happy path; keep US combo as negative 422 case.
 
 **Debugging Outcome:**
 Confirmed live. API suite 8/8 passed with that split.
+
+---
+
+### Entry 6 – Prompt iteration (register page object — bad vs refined)
+
+I kept this entry to show how I refined prompts after a failed run, not just one-shot copy-paste.
+
+**Prompt v1 (too vague — AI missed house_number):**
+```
+Create Toolshop register automation. Fill the form and submit.
+Use data-test locators.
+```
+
+**AI Response Summary (v1):**
+Generated register flow with name, email, password, address fields — no `house_number`.
+
+**What failed:** TC-UI-01 stuck on `/auth/register`. Screenshot: "House number is required."
+
+**Prompt v2 (refined — specific failure + constraint):**
+```
+UI register stays on /auth/register after submit.
+Screenshot shows "House number is required".
+Toolshop uses data-test="house_number". Update toolshopAuthPage.registerUser
+and test data. Keep faker last names short (API rejects >20 chars).
+```
+
+**AI Response Summary (v2):**
+Added `houseNumber` fill in auth page object; truncated faker names in `toolshopData.js`.
+
+**Validation Notes:**
+Re-ran TC-UI-01 — passed. I logged v1 as a reminder: vague prompts waste a debug cycle; paste error text + locator names in the follow-up prompt.
+
+**Debugging Outcome:**
+This pattern (vague → failure → specific prompt) is the iteration reviewers asked for. Same loop for OOS products and double Confirm.
